@@ -1,23 +1,25 @@
-import { Nav, Hero, Marquee, Probleme, Flux } from "./AboveFold";
-import { WhatsAppSection, Caisse, Avis, Tarifs, Faq, CtaFinal, Footer } from "./BelowFold";
+import { Nav, Hero, Marquee, Probleme, Fonctionnalites, Flux, MobileBottomBar } from "./AboveFold";
+import { WhatsAppSection, Caisse, Tarifs, Faq, Communaute, CtaFinal, Footer } from "./BelowFold";
 
 export default function Landing() {
   return (
-    <div className="min-h-screen bg-paper text-ink font-body overflow-x-clip">
+    <div className="min-h-screen bg-[#fdfbf7] text-[#10251d] font-body overflow-x-clip pb-16 md:pb-0">
       <Nav />
       <main>
         <Hero />
         <Marquee />
         <Probleme />
+        <Fonctionnalites />
         <Flux />
         <WhatsAppSection />
         <Caisse />
-        <Avis />
         <Tarifs />
+        <Communaute />
         <Faq />
         <CtaFinal />
       </main>
       <Footer />
+      <MobileBottomBar />
     </div>
   );
 }
