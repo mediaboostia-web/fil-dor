@@ -3,7 +3,7 @@ import { WhatsAppSection, Caisse, Tarifs, Faq, Communaute, CtaFinal, Footer } fr
 
 export default function Landing() {
   return (
-    <div className="min-h-screen bg-[#fdfbf7] text-[#10251d] font-body overflow-x-clip">
+    <div className="min-h-screen bg-[#fdfbf7] text-[#10251d] font-body overflow-x-hidden">
       <Nav />
       <main>
         <Hero />
